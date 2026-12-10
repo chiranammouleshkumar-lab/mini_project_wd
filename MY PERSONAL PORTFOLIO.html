@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+
+    <style>
+        body {
+            margin: 2px;
+            font-family: "Times New Roman", serif;
+            font-size: 12px;
+            background-color: #f2f2f2;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #3010bd;
+            color: white;
+            height: 25px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        nav h3 {
+            font-size: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 5px;
+            font-size: 8px;
+            font-weight: bold;
+        }
+
+        /* Profile Section */
+        header {
+            background-color: #4aadd8;
+            text-align: center;
+            height: 102px;
+            padding-top: 2px;
+            color: darkblue;
+        }
+
+        .logo {
+            background-color: white;
+            width: 70px;
+            height: 55px;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo span {
+            font-size: 15px;
+            font-weight: bold;
+            background: linear-gradient(to right, pink, skyblue);
+            border-radius: 50%;
+            color: black;
+        }
+
+        header h2 {
+            font-size: 14px;
+            margin: 10px 0 5px;
+        }
+
+        header p {
+            font-size: 7px;
+        }
+
+        /* About Section */
+        #about {
+            background-color: #f2f2f2;
+            text-align: center;
+            height: 55px;
+            padding-top: 5px;
+        }
+
+        #about h2 {
+            color: darkblue;
+            font-size: 13px;
+        }
+
+        #about p {
+            font-size: 7px;
+        }
+
+        /* Skills Section */
+        #skills {
+            background-color: orange;
+            text-align: center;
+            height: 72px;
+            padding-top: 5px;
+        }
+
+        #skills h2 {
+            color: brown;
+            font-size: 13px;
+        }
+
+        .skill {
+            display: inline-block;
+            background-color: white;
+            padding: 8px 15px;
+            margin: 2px;
+            font-size: 8px;
+            font-weight: bold;
+        }
+
+        /* Education Section */
+        #education {
+            background-color: #f2f2f2;
+            height: 189px;
+            padding-top: 10px;
+        }
+
+        #education h2 {
+            text-align: center;
+            color: red;
+            font-size: 14px;
+        }
+
+        .education-box {
+            background-color: #999191;
+            width: 22%;
+            margin: 4px 20px;
+            padding: 5px;
+            height: 28px;
+            font-size: 9px;
+        }
+
+        .education-box p {
+            margin-top: 5px;
+        }
+
+        /* Projects Section */
+        #projects {
+            background-color: #62dc65;
+            text-align: center;
+            height: 131px;
+            padding-top: 5px;
+        }
+
+        #projects h2 {
+            color: darkgreen;
+            font-size: 14px;
+        }
+
+        .project-container {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .project {
+            background-color: white;
+            width: 105px;
+            height: 65px;
+            padding: 5px;
+            font-size: 7px;
+            text-align: left;
+        }
+
+        .project h3 {
+            text-align: center;
+            font-size: 9px;
+            color: darkgreen;
+        }
+
+        /* Contact Section */
+        #contact {
+            background-color: #a5d1e9;
+            text-align: center;
+            height: 83px;
+            padding-top: 5px;
+        }
+
+        #contact h2 {
+            color: darkblue;
+            font-size: 13px;
+        }
+
+        #contact p {
+            font-size: 7px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h3>My Portfolio</h3>
+
+        <div>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Profile Section -->
+    <header>
+        <div class="logo">
+            <span>+Portfolio</span>
+        </div>
+
+        <h2>Moulesh kumar</h2>
+        <p>Aspiring Web Developer | B.Tech 1st Year Student</p>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+
+        <p>
+            I am a first-year B.Tech student with a passion for web development.
+            I am currently learning HTML, CSS, and JavaScript to build
+            responsive and user-friendly websites.
+            I am eager to keep improving my skills and contributing
+            to the field of web development.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">PROBLEM<br>SOLVING</div>
+        <div class="skill">TEAM WORK</div>
+        <div class="skill">COMMUNICATION</div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <h2>Education</h2>
+
+        <div class="education-box">
+            <b>B.Tech - Computer Science Engineering in "NRI university"</b>
+            <p>1st Year, 2026 - Present</p>
+        </div>
+
+        <div class="education-box">
+            <b>Intermediate(MPC) in "Narayana college"</b>
+            <p>Completed in 2025</p>
+        </div>
+
+        <div class="education-box">
+            <b>Secondary School(SSC) in "Sri Chaitanya school"</b>
+            <p>Completed in 2023</p>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project">
+                <h3>Healthcare Portal</h3>
+                <p>
+                    Developed a healthcare portal using HTML, CSS,
+                    and JavaScript that allows users to book appointments
+                    with doctors, view medical records, and access
+                    health-related information.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Business Website</h3>
+                <p>
+                    Created a responsive business website using HTML,
+                    CSS, and JavaScript to showcase the company's
+                    products and services.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Landing Page</h3>
+                <p>
+                    Designed a landing page for a marketing campaign
+                    using HTML, CSS, and JavaScript to capture leads
+                    and promote the product.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <p>Email: Chiranammouleshkumar@gmail.com</p>
+        <p>Phone: 9160440077</p>
+        <p>Location: Vijayawada, Andhra Pradesh</p>
+    </section>
+
+</body>
+</html>
